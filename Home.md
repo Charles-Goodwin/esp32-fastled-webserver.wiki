@@ -7,18 +7,27 @@ To give some context I have a bedroom with wooden slats running vertically down 
 My intention is to do away with the fluorescent bulbs and replace them with awesome leds.
 
 Choice of LEDs
-I'm going for ws2812b strip leds - I just love the idea of being able to totally control the colours of each individual led. There are 19 gaps and each gap is 1.3 meters tall so that makes a total length of just under 25 meters. And with this simple calculation in my head, I nearly bought a staggering 1500 leds! Hey - we like a bit of heat in our bedrooms but I sure as hell didn't want to set my bed on fire! So I revisited the numbers and realised I could save on leds by not having any that are masked by the bed. This meant I had 4 regular lengths on each side of the bed with 11 short lengths running above the head board. I also saved by going for 30 leds per meter rather than 60. This brought the grand total to 450 leds. That's better I thought and banged out an order for three 5 meter lengths at 30 leds/meter. As a last minute gesture I went for the waterproof version as I thought it may give me some leeway for defusing the lights
+I'm going for ws2812b strip leds - I just love the idea of being able to totally control the colours of each individual led. It does this by having three mini leds (red/Green/Blue) condensed into each led with a data signal telling them how bright each of the sub leds should be.
+### So how many should I need?  
+There are 19 gaps and each gap is 1.3 meters tall so that makes a total length of just under 25 meters. And with this simple calculation in my head, I nearly bought a staggering 1500 leds! Hey - we like a bit of heat in our bedrooms but I sure as hell didn't want to set my bed on fire! So I revisited the numbers and realised I could save on leds by not having any that are masked by the bed. This meant I had 4 regular lengths on each side of the bed with 11 short lengths running above the head board. I also saved by going for 30 leds per meter rather than 60. This brought the grand total to 450 leds. That's better I thought and banged out an order for three 5 meter lengths at 30 leds/meter. As a last minute gesture I went for the waterproof version as I thought it may give me some leeway for defusing the lights. Flash backs to the shocks I got from EL wire also steered me toward 5 volts rather than 12 volts.
 
-Choice of light diffusion
+### Choice of light diffusion
 Worried that I may have been a bit mean with the density of lights, I turned my attentions to light diffusion.  
 i.e get the light to spread out rather than have it condensed into laser pin pricks
 I tried various materials. Tissue paper worked fine as heralded by many people on the web but I ultimately went for Ethafoam STPE200. I discovered it by chance whilst improvising and found the foam that my micro-chips were mounted on for safe passage in the mail also served as an excellent diffuser. So I'm going with that.
 
-Choice of power 
-Again a little maths was required here from my old school days - voltage = Current x resistance
+### Choice of power 
+Again a little maths was required here. Each led is capable of taking up 60mA so in theory there will be a maximum take up of (60/1000 x 450) 27 amps. Hmmmm . . . that seems like a huge amount!
+We have our big UK appliances fitted with 13 amp fuses! What's going on? Once again a vision of my bed literally going up in smoke sprung to mind. Again I revisited the maths and realised that 13amps at 230 volts (2990 Watts) is a hell of a lot more power compared to 27 amps at 5 volts (135 Watts). That's not so bad - I can live with 135 watts. In fact, when used in practice, I'll probably draw less than half of that because the three primary led colours (red/Green/Blue) only take up a third (20mA). That said, this is not a table lamp project and a 2 amp USB is not going to come close to providing sufficient power so I logged on and purchased myself an external power block capable of delivering 30 amps at 5 volts.
+
+### Choice of led controller
+Well, I want something to drive the leds and have super connectivity (WIFI and Bluetooth) so the lights are real easy to control. The ESP32 devkitc seemed an ideal candidate so I logged on and bought myself a few. Thankfully the devkit can take 5 volts and reduce it to the ESP32 native 3.2 voltage. However this leaves us with the GPIO pins only deliver 3.2 volts so I bought a stepper to hike the voltage back up to a compatible 5 volts for the led data in terminal.
+
+ 
 
 
-  it's pointless having leds masked by the bed. I also found out that 5 meter lengths come in different led densities The particular strips I have bought are have 30 pixels per meter. Not the highest density but you have to appreciate the sheer scale of this project. We are not talking of table lamp proportions here - it's a whole fricking wall! 
-Well not quite
+
+
+
 
  
