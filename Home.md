@@ -13,7 +13,7 @@ There are 19 gaps and each gap is 1.3 meters tall so that makes a total length o
 
 ### Choice of light diffusion
 Worried that I may have been a bit mean with the density of lights, I turned my attentions to light diffusion.  
-i.e get the light to spread out rather than have it condensed into laser pin pricks
+i.e get the light to spread out rather than have it condensed into laser pin pricks  
 I tried various materials. Tissue paper worked fine as heralded by many people on the web but I ultimately went for Ethafoam STPE200. I discovered it by chance whilst improvising and found the foam that my micro-chips were mounted on for safe passage in the mail also served as an excellent diffuser. So I'm going with that.
 
 ### Choice of power 
