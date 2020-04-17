@@ -1,11 +1,12 @@
 # Welcome to my led Project
-
+## Introduction
 To give some context I have a bedroom with wooden slats running vertically down one wall that allows a rear mounted light to shine through the gaps. It was a bit of a feature in its day but one of the fluorescent bulbs now needs changing and I saw this as an ideal opportunity to give the wall a revamp. To get a better idea, I've provided a photo of the current setup
 ![Bedroom Wall](https://lh3.googleusercontent.com/RtzNk7qyHlyJlUQlyIO-JikH6X0IBAqdhQ5YqB316gs5gJXYwrOfIOjW20WjeJuioIa4GVz04lIzFuJf_9zHw4TrniV1cFaApz4bcZ-Iy--w2UJ0WabR7YxNVtpTnn1aTtn1cJzDjG9pxX275BCBPCmBwRG2ovjY4ITgwXz4I8Nn-H_-sJCfvYZTkV-Q15Q9HkQndVVGu6eVORbjvPix1DkYj1N-aa8Vh1_jkC4eK42BdeXR052MuiCLKUc3nRtHimHijYG61XJybRpLNuC-znrjQUnrdi7x2mO1En4bDpdI96nsVw2IfapWYug4AZSA6sKW3yrM4mGh2gl22ykOWqay-rfY7kjQPdEWxYsZDEb2alE5_dlFKofTmYq51eLe1JTXcsoDy0rKB6KfrTeheW_gO0dceJ7_puXoc4hMgooP0WoHDbJEIzsuASSXot_GWqEI06ywW80XGf0FV6o0W_1b9wViYIgRLwYB1OlH9dBNOlKjLDjCl8f9qYXev2vBjvAZ8aoUxsymZ2SWw0xYSKPc53mv_DwcmfbC8FTgyPjyaOjHrmb8A3r0PVc5tjzkfY3aC0H1LGcsEwpmvynVprGQ1jHhPhlkByQZ4uv2OuAdQT5YuQzGkKTb6jatpQEDohr50GukbrY4tL7e3uhbQTGf9Gdkihefcquzt6Ix88Q3BRDWHa2wol666DYHqOyU5VUIiqtaqGRPZhPKT7AZs_0JNI6-hMXl-ob9m0cqne2INDKjyupd4zE=w637-h437-no)
 
 (Of course this is a mock-up, I'm not showing everyone my unmade bed!)  
 My intention is to do away with the fluorescent bulbs and replace them with awesome leds.
 
+## Hardware
 ### Choice of LEDs 
 I'm going for ws2812b strip leds - I just love the idea of being able to totally control the colours of each individual led. It does this by having three mini leds (red/Green/Blue) condensed into each led with a data signal telling them how bright each of the sub leds should be.
 ### So how many should I need?  
@@ -48,7 +49,7 @@ If you take a closer look you'll see some arrows that snake back and forth. Thes
 
 This hardware configuration (irregular matrix/serpentine path) is a good match for the real world situation that I was presented with, but it's going to leave me with some challenges from a programming perspective. 
  
-### Software
+## Software
 So what's out there? 
 Well we have three contenders
 ### 1. Adafruit_NeoPixel    
