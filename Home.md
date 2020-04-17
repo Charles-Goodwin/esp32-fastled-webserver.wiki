@@ -66,8 +66,10 @@ AIrCoookie and his contributors are the latest kids on the block. They have made
 In fact its level of connectivity is very impressive including smart app, Infrared, Blynk, MQTT plus many other interfaces.
 
 And in the end I went for . . . FastLED. Surprised?
-Ultimately I don't think it is the right move, but I had written a bit of code for FastLED and have learned to appreciate all the time saving functions that its library exposes. And to be honest WLED looks a little overwhelming with all the functionality it provides. For instance, it took me a few hours to load all the WLED dependant libraries and get a clean compile.
-By contrast as the name suggests I had FastLED up running in no time. I also had the added advantage of finding Jason Coons project on github - [esp32-fastled-webserver](https://github.com/jasoncoon/esp32-fastled-webserver)
+Ultimately I don't think it is the right move, but I had written a bit of code for FastLED and have learned to appreciate all the time saving functions that its library exposes. And to be honest WLED looks a little overwhelming with all the functionality it provides and dare I say it - feels bloated. For instance, it took me a few hours to load all the 16+ WLED  dependant libraries and get a clean compile.
+By contrast as the name suggests I had FastLED up running in no time. I also had the added advantage of finding Jason Coon's project on github - [esp32-fastled-webserver](https://github.com/jasoncoon/esp32-fastled-webserver)
+A FastLED webserver solution where the interrupt/integration issue had been properly addressed.  
+Perfect -Just what I need!
  
 
 
