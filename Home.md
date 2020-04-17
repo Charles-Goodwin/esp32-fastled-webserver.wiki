@@ -54,7 +54,7 @@ This hardware configuration (irregular matrix/serpentine path) is a good match f
 So what's out there? 
 Well we have three contenders
 ### 1. FastLED 
-I like FastLED. It's mature and lives to a great ethos - Fast is Good! 
+I like FastLED. It's mature and lives to a great ethos - Fast is Good!  
 Whether its 
 * led refresh rates. 
 * Becoming accustomed as a beginner or 
