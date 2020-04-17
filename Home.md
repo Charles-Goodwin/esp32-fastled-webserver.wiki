@@ -6,7 +6,7 @@ To give some context I have a bedroom with wooden slats running vertically down 
 (Of course this is a mock-up, I'm not showing everyone my unmade bed!)  
 My intention is to do away with the fluorescent bulbs and replace them with awesome leds.
 
-Choice of LEDs
+### Choice of LEDs 
 I'm going for ws2812b strip leds - I just love the idea of being able to totally control the colours of each individual led. It does this by having three mini leds (red/Green/Blue) condensed into each led with a data signal telling them how bright each of the sub leds should be.
 ### So how many should I need?  
 There are 19 gaps and each gap is 1.3 meters tall so that makes a total length of just under 25 meters. And with this simple calculation in my head, I nearly bought a staggering 1500 leds! Hey - we like a bit of heat in our bedrooms but I sure as hell didn't want to set my bed on fire! So I revisited the numbers and realised I could save on leds by not having any that are masked by the bed. This meant I had 4 regular lengths on each side of the bed with 11 short lengths running above the head board. I also saved by going for 30 leds per meter rather than 60. This brought the grand total to 450 leds. That's better I thought and banged out an order for three 5 meter lengths at 30 leds/meter. As a last minute gesture I went for the waterproof version as I thought it may give me some leeway for defusing the lights. Flash backs to the shocks I got from EL wire also steered me toward 5 volts rather than 12 volts.
