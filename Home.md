@@ -50,11 +50,19 @@ If you take a closer look you'll see some arrows that snake back and forth. Thes
 
 This hardware configuration (irregular matrix/serpentine path) is a good match for the real world situation that I was presented with, but it's going to leave me with some challenges from a programming perspective. 
  
+### Software
 So what's out there? 
 Well we have three contenders
-* FastLED
+### 1. FastLED 
+I like FastLED. It's mature and lives to a great ethos - Fast is Good! 
+Whether its 
+* led refresh rates. 
+* Becoming accustomed as a beginner or 
+* Coding your own stuff 
+They make every effort to ensure your experience is FAST!
+
 * WLED
-* 
+* Adafruit_NeoPixel
 
 
 
