@@ -27,15 +27,25 @@ Well, I want something to drive the leds and have super connectivity (WIFI and B
 Whilst I feel this project is always threatening to overwhelm me with its sheer scale, there are some benefits. For starters, room for everything to fit will never be an issue with the generous cavity behind the slats. This means that rather than soldering the led strips together, I can use those handy led strip connectors. Another thing in my favour is that I already have a power supply behind the slats with sufficient room to house my power block. Finally I'm looking to achieve a solid reliable build so I'm going to house the electronics in a handy ABS enclosure.
 
 ### Matrix Opportunities
-So as I am thinking through this project I start to realise that I'm in fact building a massive matrix (all be it an irregular shaped one) and there could be opportunities that I didn't initially realise. Granted, the setup is not conducive to displaying say scrolling text but what about, say a flag, perhaps I could animate the leds to make it look like a waving flag! So I got serious and drew up a schematic in excel and came up with this  
+So as I am thinking through this project I start to realise that rather than working with individual vertical strips I'm in fact building a massive matrix (all be it an irregular shaped one) and there could be opportunities that I didn't initially realise. Granted, the setup is not conducive to displaying say scrolling text but what about, say a flag, perhaps I could animate the leds to make it look like a waving flag! So I got serious and drew up a schematic in excel and came up with this  
 ![Matrix](https://lh3.googleusercontent.com/QqhXNFLSgbw9qlNcR7fE1dV6Y3L6lcbik1eD9DhauO59KXgCFtFLkmenPd_A_cGf_sSA-aOTaPQFrcA9nJegz91oDXXomgl4NykD3IHJhcXMF1mm-v6jkn2gGshf0Wzm2aYSgoylgaNtXkjG-MNsZiJCNWd1ta6ycvbepTKGKfEy-UcUkQ43Q1xUQ7GHbb1dOlftyWr1JNJ-RR1fXIqf8zULB4I_1W3XfLkQLVIKMxoQTFJ6hVg4Z9uLW9SJVYLqDpEogPx_wrnb4rNnN5vhv7ADUybHHfHcvTNJM0dn56qEIIZA8YGBYJ1uuLObpK80U6RLaJ_wSC0HOx9-II216uFDp6hvOtGLrIuM4Kuiu7RB3iULU4m-OPwOLdKTuRWlBTFWixG4cF0XqxNXlUNjiknNe6-4_Y1HyPtw9lOE75MdCzfBmBdpWPlgEHPMHquqo9XB3Hu3P0ter1KihDGVD24yG-9ZuwdWz8gQnO8h-KAH7sV1GZqjHtg54GTmX78-apF0YujppZG8kjcCNkMr1cz2VmHRLYk_bugt3yUifhBCV2hLl31skcwfzvoKjjvwEoxdoWq2LYwN2tvHYmRMoeAGYbAt6NIB9wWOF6712TNrgtWPG8AzrOUoakprEORgwzpqRrMBWG5yiqJkxClvDNNIcjpSTdUXQrTXt36C_qbctQ7Cxo8vYcthovCfVnkdiVjEcjmuI9vpojLgYL18_44b4_IYrb6cbs02Z0PuteXmdmrPcsZLta4=w724-h507-no)
 
-So if you screw up your eyes and step back a bit, you might be able to make out a union jack - How cool is that?!
+OK, so you may have to screw up your eyes and step back a bit, but a union jack (UK Flag) is undeniably there - How cool is that?!
 I particularly love this idea as my place is in France and I love the rebellious taunt from my bedroom :-)
 
 If you take a closer look you'll see some arrows that snake back and forth. These are simply there to indicate that rather than many strips it is in fact one large strip that winds it's way back and forth serving the matrix. I have even placed some numbers at the top and bottom of the columns to represent the serial positions of the large led strip. The first led in the strip is represented by 1 in the top left and the last led is represented by 447 in the bottom right with interim values dotted across the top and bottom of each column
 
-This hardware configuration (irregular matrix/serpentine path) is a good match for the real world situation that I was presented with, but it's going to leave me with some challenges from a programming perspective 
+This hardware configuration (irregular matrix/serpentine path) is a good match for the real world situation that I was presented with, but it's going to leave me with some challenges from a programming perspective. 
+
+But first lets finish off the hardware with my first draft schematic of how I am going to wire the whole thing up
+![Schematic](https://lh3.googleusercontent.com/gutQDc-pn3cb0mwIMUnczjtf9aqKVYsjXbqROA7G8SsAeD2O7J2EKY7SWpeaDcH_yH16Xh7DF6trKezfeCJ8UIADP0uX3coGmYdz23JfQnKtw4bmCrVVL2_TSW8xNrkswdp8GJjNrZ7Vq3FGYBqv0qgcyzDL1ZabfdYf3O0qlVmnD95UwkDXC3GYDwH3B2Hzjr-XXCrq29qf-1fV_y41qycMWB5rdsWcg0ndsOPJtG-lkaq0xx9j4z3U9ovpys3QsN5wkvEVezvGIIlSYRRP7Knms5OrSI2446lCyLZZmseT85ekSBQiHo_sZUro3WOrtnREeaojAWTe5XVZmZJ_d9hI6Sux2y9O3UE7TkZFGvboCQ_gsJ6IA2_m_TmK0HTU3jm9adTm8oIjd_qHgPyPlGaTJkiwlLz6ncs877Hrp64PTRE58XSrCo97ONWCi3u84JSQtZQ9XC6Suhq6LmawMFJzOKN1t2EhIWbma51PHZZ1LYtdxOnMEfygF6ehCmsECRBeAJ7QGcGKrzTDvicYVgT85XmN8qQeuebQc2MEWiC_C-k3SMHYDAnVPhh2kiLSzop6vWH04YfUYP4BBBiwhIAK1bLYF_WQ7VYmh1lE7BvOhH8S9Zk6mtvm6z4WP17JWgZ16nNLmnzDz7yiZedZEygVl1ewXxZjz9AJvKKIBg4ztPrH_TpC6qybQhbzRzxup4x8EdVPpBNHloFZYvB3ypugwd9MI31yj6ruwRVMD4CgdIAjvB-QSiE=w505-h824-no)
+
+Software
+So what's out there? 
+Well we have three contenders
+* FastLED
+* WLED
+* 
 
 
 
