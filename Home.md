@@ -28,12 +28,12 @@ Whilst I feel this project is always threatening to overwhelm me with its sheer 
 
 ### Matrix Opportunities
 So as I am thinking through this project I start to realise that I'm in fact building a massive matrix (all be it an irregular shaped one) and there could be opportunities that I didn't initially realise. Granted, the setup is not conducive to displaying say scrolling text but what about, say a flag, perhaps I could animate the leds to make it look like a waving flag! So I got serious and drew up a schematic in excel and came up with this  
-![Matrix](https://photos.google.com/share/AF1QipNgEGn8LBmE56pP8XmF5DCSluiTSOcDDDmZo8My-wZzvaXcSdDYVDiX_6k3N6Nlvw/photo/AF1QipM70PB2JXRyK8B55k3FtGQ_f7WOonqaxKH3By-e?key=VHJZZXVtbWdQS1l5SVdhajFJR3ZrVnJUZlFTcUt3)
+![Matrix](https://lh3.googleusercontent.com/QqhXNFLSgbw9qlNcR7fE1dV6Y3L6lcbik1eD9DhauO59KXgCFtFLkmenPd_A_cGf_sSA-aOTaPQFrcA9nJegz91oDXXomgl4NykD3IHJhcXMF1mm-v6jkn2gGshf0Wzm2aYSgoylgaNtXkjG-MNsZiJCNWd1ta6ycvbepTKGKfEy-UcUkQ43Q1xUQ7GHbb1dOlftyWr1JNJ-RR1fXIqf8zULB4I_1W3XfLkQLVIKMxoQTFJ6hVg4Z9uLW9SJVYLqDpEogPx_wrnb4rNnN5vhv7ADUybHHfHcvTNJM0dn56qEIIZA8YGBYJ1uuLObpK80U6RLaJ_wSC0HOx9-II216uFDp6hvOtGLrIuM4Kuiu7RB3iULU4m-OPwOLdKTuRWlBTFWixG4cF0XqxNXlUNjiknNe6-4_Y1HyPtw9lOE75MdCzfBmBdpWPlgEHPMHquqo9XB3Hu3P0ter1KihDGVD24yG-9ZuwdWz8gQnO8h-KAH7sV1GZqjHtg54GTmX78-apF0YujppZG8kjcCNkMr1cz2VmHRLYk_bugt3yUifhBCV2hLl31skcwfzvoKjjvwEoxdoWq2LYwN2tvHYmRMoeAGYbAt6NIB9wWOF6712TNrgtWPG8AzrOUoakprEORgwzpqRrMBWG5yiqJkxClvDNNIcjpSTdUXQrTXt36C_qbctQ7Cxo8vYcthovCfVnkdiVjEcjmuI9vpojLgYL18_44b4_IYrb6cbs02Z0PuteXmdmrPcsZLta4=w724-h507-no)
 
 So if you screw up your eyes and step back a bit, you might be able to make out a union jack - How cool is that?!
 I particularly love this idea as my place is in France and I love the rebellious taunt from my bedroom :-)
 
-If you take a closer look you'll see some arrows that snake back and forth. These are simply there to indicate the path of the data line 
+If you take a closer look you'll see some arrows that snake back and forth. These are simply there to indicate the path of the data line as it winds it's way back and forth serving the matrix. I have even placed some numbers at the top and bottom of the columns to represent the serial position of the led.
 
 
  
