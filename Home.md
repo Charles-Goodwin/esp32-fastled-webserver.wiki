@@ -33,7 +33,10 @@ So as I am thinking through this project I start to realise that I'm in fact bui
 So if you screw up your eyes and step back a bit, you might be able to make out a union jack - How cool is that?!
 I particularly love this idea as my place is in France and I love the rebellious taunt from my bedroom :-)
 
-If you take a closer look you'll see some arrows that snake back and forth. These are simply there to indicate the path of the data line as it winds it's way back and forth serving the matrix. I have even placed some numbers at the top and bottom of the columns to represent the serial position of the led.
+If you take a closer look you'll see some arrows that snake back and forth. These are simply there to indicate that rather than many strips it is in fact one large strip that winds it's way back and forth serving the matrix. I have even placed some numbers at the top and bottom of the columns to represent the serial positions of the large led strip. The first led in the strip is represented by 1 in the top left and the last led is represented by 447 in the bottom right with interim values dotted across the top and bottom of each column
+
+This hardware configuration (irregular matrix/serpentine path) is a good match for the real world situation that I was presented with, but it's going to leave me with some challenges from a programming perspective 
+
 
 
  
