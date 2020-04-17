@@ -37,10 +37,18 @@ If you take a closer look you'll see some arrows that snake back and forth. Thes
 
 This hardware configuration (irregular matrix/serpentine path) is a good match for the real world situation that I was presented with, but it's going to leave me with some challenges from a programming perspective. 
 
-But first lets finish off the hardware with my first draft schematic of how I am going to wire the whole thing up
+But first lets finish off the hardware with my first draft schematic of how I am going to wire the whole thing up 
+
 ![Schematic](https://lh3.googleusercontent.com/gutQDc-pn3cb0mwIMUnczjtf9aqKVYsjXbqROA7G8SsAeD2O7J2EKY7SWpeaDcH_yH16Xh7DF6trKezfeCJ8UIADP0uX3coGmYdz23JfQnKtw4bmCrVVL2_TSW8xNrkswdp8GJjNrZ7Vq3FGYBqv0qgcyzDL1ZabfdYf3O0qlVmnD95UwkDXC3GYDwH3B2Hzjr-XXCrq29qf-1fV_y41qycMWB5rdsWcg0ndsOPJtG-lkaq0xx9j4z3U9ovpys3QsN5wkvEVezvGIIlSYRRP7Knms5OrSI2446lCyLZZmseT85ekSBQiHo_sZUro3WOrtnREeaojAWTe5XVZmZJ_d9hI6Sux2y9O3UE7TkZFGvboCQ_gsJ6IA2_m_TmK0HTU3jm9adTm8oIjd_qHgPyPlGaTJkiwlLz6ncs877Hrp64PTRE58XSrCo97ONWCi3u84JSQtZQ9XC6Suhq6LmawMFJzOKN1t2EhIWbma51PHZZ1LYtdxOnMEfygF6ehCmsECRBeAJ7QGcGKrzTDvicYVgT85XmN8qQeuebQc2MEWiC_C-k3SMHYDAnVPhh2kiLSzop6vWH04YfUYP4BBBiwhIAK1bLYF_WQ7VYmh1lE7BvOhH8S9Zk6mtvm6z4WP17JWgZ16nNLmnzDz7yiZedZEygVl1ewXxZjz9AJvKKIBg4ztPrH_TpC6qybQhbzRzxup4x8EdVPpBNHloFZYvB3ypugwd9MI31yj6ruwRVMD4CgdIAjvB-QSiE=w505-h824-no)
 
-Software
+As you can see, I've pretty much discussed most of the elements already (LED strip, Power supply, ESP DevKitC board, voltage stepper). A few points to note are 
+* I've added a capacitor and a resistor to smooth things out and hopefully extend the life of the led strips. 
+* The schematic illustrates how the components will be partitioned inside and outside of the PCB enclosure.
+* The schematic also pays tribute to the notorious voltage drop that long led strips suffer. Rather than powering them from one end, voltage is applied at intervals along the length of the led strip.
+* I have a barrel connector for the power and a single pin for the data line
+
+One thing the schematic has failed to illustrate is that I'm going to solder a single row header to the board so that I can remove and mount the ESP32 dev board easily
+ 
 So what's out there? 
 Well we have three contenders
 * FastLED
