@@ -1,1 +1,5 @@
-New Functions
+Code Changes
+Annotated code should be self explanatory but it's always nice to have an overview to help better put it into context.
+XYMatrix  
+FastLED comes with many effects with accompanying examples but they are mainly aimed at a single led strip with the one exception XYMatrix. This basically accepts xy coordinates and returns the serial position of the led. It is able to do this whether you configure the led strips in a serpentine fashion running back and forth or all running in the same direction.
+[Aligned](https://lh3.googleusercontent.com/j_Ab3x5mFfhlBY9PTyQQ-b_OqNQhsKJHWKxX6A-XknQ4USVMEbjbECndIrnz-G8H2fXkPGj07OKDL4Umx7mNQhk5f3DGldj9hckfeH6GrG_chzkfPOreEWfhsHpXn_eAStTos-PXq4wi8mXf2HFAiMIVagZDIQ6UskQQmEh8fsr7DuUwDyAh9CgTlKpkgChycpWXwCDvxBxDk2BK9wAbn2zoCedaxfClNvZavuF7SjxQHh7rSCmTMSTsiD3ceZvKMzSB8ZtCM31VaCRj8JZa6uZkF3P8lvu_XmTF5jT-o4msBmNqF_wHtYvIEw4HMLLCO79p1g-_9LBJzMDrtvZmcKUKwKgwacLIZuDnXfIgR9eZzbpPg33UU71x7tZnBMDxPATlDvIFl81O5YHlR2U0Wyid5pb0Yz-1F0N-x6naYbcuAomP8zsDEqiweJhI1XkohOBORHACrWZ7Xog8wTqwDX7bUnaJboAeGcWx_g-1lkjCIni6G2KZcbcnkqz6uRE7zbTZBjlA1YBDhFHPgpYcBLsbjWl9knljh86mDKc5Z1CyTID5ugKrAyv7ekSthjAHhXDQj_0LuPLxWRrtEUaFB1j6as9jnkavZR4P1A-whbjc9cZr4BbkUSh8KRE28WnprDzpWax7lGMTjwHFsBZcNn4ABExQR0LGc79UCMGhfvXi1fAQwRN6L6BKvyG94g=w306-h166-no)
