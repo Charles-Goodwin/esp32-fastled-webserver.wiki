@@ -13,15 +13,31 @@ There are 19 gaps and each gap is 1.3 meters tall so that makes a total length o
 
 ### Choice of light diffusion
 Worried that I may have been a bit mean with the density of lights, I turned my attentions to light diffusion.  
-i.e get the light to spread out rather than have it condensed into laser pin pricks  
+i.e get the light to spread out rather than have laser pin pricks of light  
 I tried various materials. Tissue paper worked fine as heralded by many people on the web but I ultimately went for Ethafoam STPE200. I discovered it by chance whilst improvising and found the foam that my micro-chips were mounted on for safe passage in the mail also served as an excellent diffuser. So I'm going with that.
 
 ### Choice of power 
 Again a little maths was required here. Each led is capable of taking up 60mA so in theory there will be a maximum take up of (60/1000 x 450) 27 amps. Hmmmm . . . that seems like a huge amount!
-I mean, we have our big UK appliances fitted with only 13 amp fuses! What's going on? Once again a vision of my bed literally going up in smoke sprung to mind. Again I revisited the maths and realised that 13amps at 230 volts (2990 Watts) is a hell of a lot more power compared to 27 amps at 5 volts (135 Watts). That's not so bad - I can live with 135 watts. In fact, when used in practice, I'll probably draw less than half of that because the three primary led colours (red/Green/Blue) only take up a third (20mA). That said, this is not a table lamp project and a 2 amp USB is not going to come close to providing sufficient power so I logged on and purchased myself an external power block capable of delivering 30 amps at 5 volts.
+I mean, we have our big UK appliances fitted with only 13 amp fuses! What's going on? Once again a vision of my bed literally going up in smoke sprung to mind. Again I revisited the maths and realised that 13amps at 230 volts (2990 Watts) is a hell of a lot more power compared to 27 amps at 5 volts (135 Watts). That's not so bad - I can live with 135 watts. In fact, when used in practice, I'll probably draw less than half of that because the three primary led colours (red/Green/Blue) only take up a third (20mA). That said, this is not a table lamp project and a 2 amp USB is not going to come close to providing sufficient power. I needed an external power source to switch me from AC mains to 5 volts  so I logged on and purchased myself a metal cage power block capable of delivering 30 amps at 5 volts.
 
 ### Choice of led controller
-Well, I want something to drive the leds and have super connectivity (WIFI and Bluetooth) so the lights are real easy to control. The ESP32 devkitc seemed an ideal candidate so I logged on and bought myself a few. Thankfully the devkit can take 5 volts and reduce it to the ESP32 native 3.2 voltage. However this leaves us with the GPIO pins only delivering 3.2 volts so I bought a stepper to hike the voltage back up to a compatible 5 volts for the led data in terminal.
+Well, I want something to drive the leds and have super connectivity (WIFI and Bluetooth) so the lights are real easy to control. The ESP32 devkitc seemed an ideal candidate so I logged on and bought myself a few. Thankfully the devkit can take 5 volts directly from my power pack and reduce it to the ESP32 native 3.2 voltage. However this leaves us with the GPIO pins only delivering 3.2 volts so I bought a stepper to hike the voltage back up to a compatible 5 volts for the led data-in terminal.
+
+### Other hardware to consider
+Whilst I feel this project is always threatening to overwhelm me with its sheer scale, there are some benefits. For starters, room for everything to fit will never be an issue with the generous cavity behind the slats. This means that rather than soldering the led strips together, I can use those handy led strip connectors. Another thing in my favour is that I already have a power supply behind the slats with sufficient room to house my power block. Finally I'm looking to achieve a solid reliable build so I'm going to house the electronics in a handy ABS enclosure.
+
+### Matrix Opportunities
+So as I am thinking through this project I start to realise that I'm in fact building a massive matrix (all be it an irregular shaped one) and there could be opportunities that I didn't initially realise. Granted, the setup is not conducive to displaying say scrolling text but what about, say a flag, perhaps I could animate the leds to make it look like a waving flag! So I got serious and drew up a schematic in excel and came up with this  
+![Led Matrix](https://lh3.googleusercontent.com/8cJqZ3wFjVeA1N9D9snu193nRaE4M_lSxp-bVX0x7b-i-H8rjY9CBmYDQfNXirhL6EkcAIDHck8qcG6iuxBOLA0lPsnIR9s-STs3aemr4_tES7qJxaAu-ileCWfitdvWmqwYSEFjqsyWGiz7QGLO0orKp11lW5mHQO04df2j3629k5mUNC3pKzJqBPR_u7umFFkP2wXZfxQXI_7mv374quKZph6aieM8zLtu8sSxqX7gRknNN-UJ2yUHcezEj_qUdDW1B8eZWuBXcxE6HsGUCvbvfAEdZWNBA2BopSvIVVSCeIiidIvDmWhQIBt93xrPbV_vc7VXVl5nY4WBUiUYh2Qcn6JDV1_-UPOXoG7MaVTmjJZaYu6yg7Y6O9_DL-auGJH8kQXKin6TztcmsMEtjUUzbkPnLRdago4k_DSJe_mKUYjtt28jJ60DVHkooZcWVvLb2Z4OZ-CvKWvc8jBaP2jZiRNfCUdA55Q4dSW04591Hz5L3lJauP-zgq7p1JhXg2sDp1Cl5cqvrtqONYFzUuYVVlEbqnoQfRL2lJK3w-aIDDN_KWKqwjtU5NizmRdZPLHBbmV8JaoLNAzZ0Bz1v0y0absuTOf2Z7YYXokTnzOwnXF-a-cWM4_7-JfTkLjzs1D5kiqw8Ui4zgt2QXmaeBvHqcoCc7Dk0qnjKTKvWb4gvobQEL6RPgvshYrjjw=w724-h507-no)
+
+So if you screw up your eyes and step back a bit, you might be able to make out a union jack - How cool is that?!
+I particularly love this idea as my place is in France and I love the rebellious taunt from my bedroom :-)
+
+If you take a closer look you'll see some arrows that snake back and forth. These are simply there to indicate the path of the data line 
+
+
+ 
+
 
  
 
