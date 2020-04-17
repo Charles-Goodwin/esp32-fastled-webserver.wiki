@@ -50,7 +50,7 @@ This hardware configuration (irregular matrix/serpentine path) is a good match f
  
 ## Software
 So what's out there? 
-Well we have three contenders
+Well we have three major contenders:
 ### 1. Adafruit_NeoPixel    
 Adafruit were the first guys on the scene. After all, if you are selling led strips it makes sense to accompany them with freely supplied/supported software. That said, they acknowledge that FastLED is better suited for more ambitious projects.  
 ### 2. FastLED  
