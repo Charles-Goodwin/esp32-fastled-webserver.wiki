@@ -69,7 +69,9 @@ And in the end I went for . . . FastLED. Surprised?
 Ultimately I'm not yet convinced it is the right move, but I had written a bit of code for FastLED and have learned to appreciate all the time saving functions that its library exposes. And to be honest WLED looks a little overwhelming with all the functionality it provides and dare I say it - feels bloated. For instance, it took me a few hours to load all the 16+ WLED  dependant libraries and finally get a clean compile.  
 By contrast as the name suggests I had FastLED up running in no time. I also had the added advantage of finding [Jason Coon's](https://github.com/jasoncoon)project on github - [esp32-fastled-webserver](https://github.com/jasoncoon/esp32-fastled-webserver)
 A FastLED webserver solution where the interrupt/integration issue had been properly addressed.  
-Perfect -Just what I need!
+Perfect -Just what I need!  
+  
+And so on to 
  
 
 
