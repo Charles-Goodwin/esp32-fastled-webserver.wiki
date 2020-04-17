@@ -9,15 +9,16 @@ Serpentine Configuration / Alternative Configuration
 
 The maths was fun and eventually I came up with my first stab which you can take a look at in the xy.h file
 
-## New Patterns
+## New Patterns  
+So now that I have my XY function I can turn my attention to building some genuine matrix led patterns.
 
-* Falling code  
-So now that I have my XY function I can turn my attention to building some genuine matrix led patterns. And what better way than coming up with our own version of falling code from the Matrix movie. I added this as a new function within the patterns file.
+* **Falling code**  
+To celebrate my new matrix I've come up with my own version of falling code from the Matrix movie. I added this as a new function within the patterns file.
 
-* Fire  
-This is a matrix take on the original fire pattern created by Mark Kriegsman. OMG - see what I have just done there; I've pratically just set my bed on fire - I just hope it isn't an omen!
+* **Fire ** 
+This is a matrix take on the original fire pattern created by Mark Kriegsman. OMG - see what I have just done there; I've practically just set fire to my bed - I just hope it isn't an omen!
 
-* waveFlag  
+* **waveFlag  **
 This is a work in progress. I'm sure it will need a few iterations before I manage to successfully load csv files from spiffs 
 
 
