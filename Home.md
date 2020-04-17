@@ -44,7 +44,7 @@ So as I am thinking through this project I start to realise that rather than wor
 OK, so you may have to screw up your eyes and step back a bit, but a union jack (UK Flag) is undeniably there - How cool is that?!
 I particularly love this idea as my place is in France and I love the rebellious taunt from my bedroom :-)
 
-If you take a closer look you'll see some arrows that snake back and forth. These are simply there to indicate that rather than many strips it is in fact one large strip that winds it's way back and forth serving the matrix. I have even placed some numbers at the top and bottom of the columns to represent the serial positions of the large led strip. The first led in the strip is represented by 1 in the top left and the last led is represented by 447 in the bottom right with interim values dotted across the top and bottom of each column
+If you take a closer look you'll see some arrows that snake back and forth. These are simply there to indicate that rather than many strips it is in fact one large strip that winds it's way back and forth serving the matrix. I have even placed some numbers at the top and bottom of the columns to represent the serial positions of the leds on the large strip. The first led in the strip is represented by 1 in the top left and the last led is represented by 447 in the bottom right with interim values dotted across the top and bottom of each column
 
 This hardware configuration (irregular matrix/serpentine path) is a good match for the real world situation that I was presented with, but it's going to leave me with some challenges from a programming perspective. 
  
@@ -63,8 +63,12 @@ They make every effort to ensure your experience is FAST!
 They also support a wide range of chipsets so if you decide to switch chipsets - zero pain. Or perhaps you run with a different chipset in your next project, you can stick with FastLED and continue to leverage all their great time saving functions  
 ### 3. WLED  
 AIrCoookie and his contributors are the latest kids on the block. They have made incredible progress mopping up the best of breed in their path (yep - they've even sucked in some of the best features of FastLED) They also neatly side stepped the one weakness plagued by FastLEDs - [painful integration issues](https://github.com/FastLED/FastLED/wiki/Interrupt-problems) when trying to combine other great features. WLED on the other hand delivers the full Webserver/LED package in one go - BOOM!  
-In fact its level of connectivity is very impressive including Infrared, Blynk, MQTT plus many other interfaces.
+In fact its level of connectivity is very impressive including smart app, Infrared, Blynk, MQTT plus many other interfaces.
 
+And in the end I went for . . . FastLED. Surprised?
+Ultimately I don't think it is the right move, but I had written a bit of code for FastLED and have learned to appreciate all the time saving functions that its library exposes. And to be honest WLED looks a little overwhelming with all the functionality it provides. For instance, it took me a few hours to load all the WLED dependant libraries and get a clean compile.
+By contrast as the name suggests I had FastLED up running in no time. I also had the added advantage of finding Jason Coons project on github - [esp32-fastled-webserver](https://github.com/jasoncoon/esp32-fastled-webserver)
+ 
 
 
 
