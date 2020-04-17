@@ -64,7 +64,7 @@ Whether its
 They make every effort to ensure your experience is FAST!
 They also support a wide range of chipsets so if you decide to switch chipsets - zero pain. Or perhaps you run with a different chipset in your next project, you can stick with FastLED and continue to leverage all their great time saving functions  
 3. WLED
-AIrCoookie and his contributors are the latest kids on the block. They have made incredible progress mopping up the best of breed in their path (yep - they've even sucked in some of the best features of FastLED) They also neatly side stepped the one weakness plagued by FastLEDs - [painful integration issues](https://github.com/FastLED/FastLED/wiki/Interrupt-problems) with combining other great features. WLED on the other hand as the name suggests delivered the full Webserver/LED package in one go - BOOM!
+AIrCoookie and his contributors are the latest kids on the block. They have made incredible progress mopping up the best of breed in their path (yep - they've even sucked in some of the best features of FastLED) They also neatly side stepped the one weakness plagued by FastLEDs - [painful integration issues](https://github.com/FastLED/FastLED/wiki/Interrupt-problems) when combining other great features. WLED on the other hand delivers the full Webserver/LED package in one go - BOOM!
 
 
 
