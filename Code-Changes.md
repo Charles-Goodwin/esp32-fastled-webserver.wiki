@@ -9,6 +9,7 @@ Serpentine Configuration / Alternative Configuration
 
 The maths was fun and eventually I came up with my first stab which you can take a look at in the xy.h file
 
-New Patterns
-So now that I have my XY function I can turn my attention to building some genuine matrix led patterns
+### New Patterns
+So now that I have my XY function I can turn my attention to building some genuine matrix led patterns. And what better way than coming up with our own version of falling code from the Matrix movie. This was added as a new function within the patterns file
+
  
