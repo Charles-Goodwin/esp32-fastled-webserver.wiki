@@ -53,16 +53,19 @@ This hardware configuration (irregular matrix/serpentine path) is a good match f
 ### Software
 So what's out there? 
 Well we have three contenders
-### 1. FastLED 
+### 1. Adafruit_NeoPixel    
+Adafruit were the first guys on the scene. After all, if you are selling led strips it makes sense to accompany them with freely supplied/supported software. That said, they acknowledge that FastLED is better suited for more ambitious projects.  
+### 2. FastLED  
 I like FastLED. It's mature and lives to a great ethos - Fast is Good!  
 Whether its 
 * led refresh rates. 
 * Becoming accustomed as a beginner or 
-* Coding your own stuff 
+* Coding your own stuff  
 They make every effort to ensure your experience is FAST!
+They also support a wide range of chipsets so if you decide to switch chipsets - zero pain. Or perhaps you run with a different chipset in your next project, you can stick with FastLED and continue to leverage all their great time saving functions  
+3. WLED
+AIrCoookie and his contributors are the latest kids on the block. They have made incredible progress mopping up the best of breed in their path (yep - they've even sucked in some of the best features of FastLED) They also neatly side stepped the one weakness plagued by FastLEDs - [https://github.com/FastLED/FastLED/wiki/Interrupt-problems](painful integration issues) with combining other great features. WLED on the other hand as the name suggests delivered the full Webserver/LED package in one go - BOOM!
 
-* WLED
-* Adafruit_NeoPixel
 
 
 
