@@ -54,9 +54,9 @@ Well we have three major contenders:
 ### 1. Adafruit_NeoPixel    
 Adafruit were the first guys on the scene. After all, if you are selling led strips it makes sense to accompany them with freely supplied/supported software. That said, they acknowledge that FastLED is better suited for more ambitious projects.  
 ### 2. FastLED  
-I like FastLED. It's mature and lives to a great ethos - Fast is Good!  
+I like FastLED. It's mature and lives to a great ethos - Fast is GOOD!  
 Whether its 
-* led refresh rates. 
+* led frame rates. 
 * Becoming accustomed as a beginner or 
 * Coding your own stuff  
 They make every effort to ensure your experience is FAST!
@@ -65,8 +65,8 @@ They also support a wide range of chipsets so if you decide to switch chipsets -
 AIrCoookie and his contributors are the latest kids on the block. They have made incredible progress mopping up the best of breed in their path (yep - they've even sucked in some of the best features of FastLED) They also neatly side stepped the one weakness plagued by FastLEDs - [painful integration issues](https://github.com/FastLED/FastLED/wiki/Interrupt-problems) when trying to combine other great features. WLED on the other hand delivers the full Webserver/LED package in one go - BOOM!  
 In fact its level of connectivity is very impressive including smart app, Infrared, Blynk, MQTT plus many other interfaces.
 
-And in the end I went for . . . FastLED. Surprised?  
-Ultimately I don't think it is the right move, but I had written a bit of code for FastLED and have learned to appreciate all the time saving functions that its library exposes. And to be honest WLED looks a little overwhelming with all the functionality it provides and dare I say it - feels bloated. For instance, it took me a few hours to load all the 16+ WLED  dependant libraries and finally get a clean compile.  
+And in the end I went for . . . FastLED. Surprised?   
+Ultimately I'm not yet convinced it is the right move, but I had written a bit of code for FastLED and have learned to appreciate all the time saving functions that its library exposes. And to be honest WLED looks a little overwhelming with all the functionality it provides and dare I say it - feels bloated. For instance, it took me a few hours to load all the 16+ WLED  dependant libraries and finally get a clean compile.  
 By contrast as the name suggests I had FastLED up running in no time. I also had the added advantage of finding [Jason Coon's](https://github.com/jasoncoon)project on github - [esp32-fastled-webserver](https://github.com/jasoncoon/esp32-fastled-webserver)
 A FastLED webserver solution where the interrupt/integration issue had been properly addressed.  
 Perfect -Just what I need!
