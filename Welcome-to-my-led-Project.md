@@ -71,7 +71,7 @@ By contrast as the name suggests I had FastLED up running in no time. I also had
 A FastLED webserver solution where the interrupt/integration issue had been properly addressed.  
 Perfect -Just what I need!  
   
-And so on to 
+And so on to [my coding changes](https://github.com/Charles-Goodwin/esp32-fastled-webserver/wiki/Code-Changes)
  
 
 
