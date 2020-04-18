@@ -6,5 +6,4 @@ I've also had time to jot down my thoughts explaining why I have made some of th
 [First Section](https://github.com/Charles-Goodwin/esp32-fastled-webserver/wiki/1.-Hardware-and-Software) I've covered the hardware and software  
 [Second Section](https://github.com/Charles-Goodwin/esp32-fastled-webserver/wiki/2.-Code-Changes) I've given some background to the code changes I have made   
 
-Feel free to browse through it and leave any comments  
-
+Feel free to browse through it and drop me a line
